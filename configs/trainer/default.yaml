@@ -3,7 +3,7 @@ _target_: lightning.pytorch.trainer.Trainer
 default_root_dir: ${paths.output_dir}
 
 min_epochs: 1 # предотвращает раннюю остановку
-max_epochs: 10
+max_epochs: 5
 
 # смешанная точность для дополнительного ускорения
 # precision: 16-mixed

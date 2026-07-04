@@ -2,9 +2,9 @@ _target_: src.data.cs_datamodule.CSDataModule
 
 _recursive_: false
 
-batch_size: 2
+batch_size: 4
 num_workers: 4
-pin_memory: false
+pin_memory: true
 persistent_workers: true
 input_shape: 512
 

@@ -5,3 +5,5 @@
 - _target_: torchvision.transforms.v2.RandomPerspective
   distortion_scale: 0.2
   p: 0.3
+- _target_: torchvision.transforms.v2.RandomHorizontalFlip # отражение по горизонтале
+  p: 0.5
