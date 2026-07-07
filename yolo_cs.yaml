@@ -1,0 +1,13 @@
+# Dataset root directory relative to the yolov5 directory
+path: data
+
+path: /shift-intensive-detector/data  # Корневая папка датасета
+train: E:\shift_intensive\shift-intensive-detector\data\train\images
+val: E:\shift_intensive\shift-intensive-detector\data\val\images
+
+
+# Classes (example using 80 COCO classes)
+names:
+    0: c-ter
+    1: ter
+  
